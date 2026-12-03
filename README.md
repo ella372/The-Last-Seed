@@ -43,3 +43,9 @@ Dokumentacioni i projektit përfshin:
 -Game Design Document (GDD) v0.1 – Core Gameplay Loop, Game States, rregullat e testueshme, kushtet e fitores, rastet e testimit dhe Playtest Report.
 
 
+
+## Versioni i ri 3D (Assets/Scripts/TheLastSeed3D)
+Loja u rindërtua si aventurë 3D: roboti mbledh Farat e Jetës, i mbjell te pemët e vdekura, i ujit me ujë nga stacionet dhe i mbron nga armiqtë në 4 nivele (Fushat e Ndryshkura, Këneta Toksike, Majat e Ngrira, Shkretëtira e Zjarrtë), me bosin Golemi i Hirit në fund.
+Gjithçka ndërtohet nga kodi (pa prefabs): hap `Assets/Scenes/SampleScene` dhe shtyp **Play**.
+
+**Kontrollet:** WASD lëviz · klik i majtë / J gjuaj ujë · Space kërce · Shift dash · E mbill / ujit / hap / fol · Q Bloom · F mburojë · R bombë me fara · Esc pauzë · klik i djathtë / Z X rrotullo kamerën.
