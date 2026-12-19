@@ -7,7 +7,7 @@ Puna organizohet sipas rrjedhës natyrale të zhvillimit, jo sipas personave. Ç
 1. **M1 · Pastrimi** – mbyllen issues e lojës së vjetër (grid, turne), hiqen asetet e papërdorura, README pa kontradikta.
 2. **M2 · Forma finale** – versioni web si lojë finale; balancimi i vështirësisë dhe i yjeve; kontrollet në telefon.
 3. **M3 · Testimi** – rrjedha e plotë e 4 niveleve, rezolucionet, PBT9 i përditësuar për versionin final.
-4. **M4 · Hostimi dhe demoja** – GitHub Pages aktiv, test në disa pajisje, kod QR për kolegët gjatë prezantimit.
+4. **M4 · Hostimi dhe demoja** – loja online në Vercel (pa GitHub Pages), test në disa pajisje, kod QR për kolegët gjatë prezantimit.
 
 ## Statuset e një issue
 

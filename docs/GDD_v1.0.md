@@ -86,4 +86,5 @@ Rastet e plota të testimit dhe evidenca janë te PBT9 (Test Plan, Bug Backlog, 
 
 ## 11. Hostimi
 
-Loja hostohet falas në GitHub Pages nga dega `gh-pages`: https://ella372.github.io/The-Last-Seed/
+Loja hostohet falas në Vercel, nga dosja `web/` e degës `main`: https://the-last-seed-web.vercel.app/
+Çdo push në `main` bën deploy automatik. Faqja me kod QR për demon: https://the-last-seed-web.vercel.app/qr.html
