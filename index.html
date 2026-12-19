@@ -761,7 +761,7 @@ function purify(s){juiceTree(s);s.state='alive';s.dead.visible=false;s.beam.visi
   g.position.set(x,H(x,z),z);g.scale.setScalar(.01);world.add(g);flora.push({g,t:-i*.02,s:rnd(.8,1.6)})}
  sfx('bloom');P.happyT=2.5;P.bloom=Math.min(100,P.bloom+40);P.hp=Math.min(P.mhp,P.hp+30);burst(s.x,3,s.z,0xd4ff6a,50,9);shake(.4);
  const left=shrines.filter(q=>q.state!=='alive').length;
- if(left)toast(`🌳 Shenjtorja mori jetë! Edhe ${left}.`);
+ if(left)toast(`🌳 Pema mori jetë! Edhe ${left}.`);
  else if(L.boss){toast('⚠️ Toka po dridhet… Golemi i Hirit u zgjua në qendër!');boss=spawnEnemy('golem',0,-14,{forced:true});$('boss').style.display='block';shake(1)}
  else{toast('🌀 Të gjitha pemët jetojnë! Portali u hap në qendër.');openPortal();greenWorld()}}
 
