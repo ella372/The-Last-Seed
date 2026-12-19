@@ -30,9 +30,12 @@ Të ringjallen pemët e vdekura në 4 nivele dhe të mundet Golemi i Hirit në n
 
 ## Si ta luash
 
-1. Hap projektin me **Unity 6 (6000.6.7f1)**.
-2. Hap `Assets/Scenes/SampleScene`.
-3. Shtyp **Play**. Gjithçka ndërtohet nga kodi kur nis loja.
+**Online (versioni final për demo):** https://ella372.github.io/The-Last-Seed/
+Hapet në shfletues, në laptop ose telefon, pa instalim.
+
+Versioni final është **versioni web** në `web/index.html`: një skedar i vetëm HTML me three.js, që përmban të gjithë lojën. Ky është versioni që hostohet dhe prezantohet.
+
+Projekti Unity në këtë repo (`Assets/Scripts/TheLastSeed3D`) është versioni i parë i lojës së re 3D. Mbetet si referencë dhe nuk ka përmirësimet e fundit (muzika, vështirësia, yjet, harta). Për ta hapur: Unity 6 (6000.6.7f1) → `Assets/Scenes/SampleScene` → Play. Build-i i tij për web ndodhet te https://ella372.github.io/The-Last-Seed/unity/.
 
 ## Kontrollet
 
@@ -48,18 +51,28 @@ Të ringjallen pemët e vdekura në 4 nivele dhe të mundet Golemi i Hirit në n
 | R | bombë me fara |
 | Esc / P | pauzë |
 | Klik i djathtë / Z, X | rrotullo kamerën |
+| M | harta |
+| H | fshih / shfaq kartën e kontrolleve |
+
+## Veçoritë e versionit final
+
+- 4 nivele dhe bosi final, me 3 robotë për të zgjedhur.
+- Vështirësia: Lehtë, Normale, Vështirë.
+- Kombo kur mund armiqtë shpejt njëri pas tjetrit, me hekurishte shtesë.
+- Pemët e ringjallura shërojnë robotin kur qëndron pranë tyre.
+- 1–3 yje në fund të çdo niveli, sipas kohës dhe dëmit të marrë.
+- Muzikë e krijuar nga kodi për çdo nivel, që ndryshon me armiqtë, natën dhe bosin.
+- Harta (M), cikli ditë/natë, arka, dyqani i përmirësimeve.
 
 ## Teknologjitë
 
-- Unity 6, Universal Render Pipeline (URP), Input System
-- C#
-- Modelet 3D, UI-ja (IMGUI) dhe zërat krijohen nga kodi me primitivë të Unity-t, pa asete të jashtme.
-
-Kodi i lojës ndodhet në `Assets/Scripts/TheLastSeed3D`.
+- **Versioni final (web):** HTML, CSS, JavaScript, three.js r128, Web Audio API.
+- **Versioni Unity:** Unity 6, URP, C#, Input System.
+- Në të dy versionet, modelet 3D, UI-ja dhe zërat krijohen nga kodi, pa asete të jashtme. Fizika (graviteti, lëvizja, përplasjet me rrathë) është shkruar vetë, pa motor fizike.
 
 ## Dokumentimi i projektit
 
-Dokumentet e mëposhtme dorëzohen veçmas dhe nuk ndodhen në këtë repo:
+Plani i punës dhe mësimet ndodhen te `docs/`. Dokumentet e mëposhtme dorëzohen veçmas dhe nuk ndodhen në këtë repo:
 
 - Project Charter v0.1: analiza e ideve, Problem Statement, rregullat e lojës, komponenti algoritmik dhe kufizimet e projektit.
 - Project Charter v0.2: analiza e lojtarit dhe kontekstit të përdorimit, Player & Use Context Canvas, historitë e lojtarit dhe rreziqet e përvojës.
