@@ -30,13 +30,15 @@ Të ringjallen pemët e vdekura në 4 nivele dhe të mundet Golemi i Hirit në n
 
 ## Si ta luash
 
-**Online (versioni final për demo):** https://ella372.github.io/The-Last-Seed/
+**Online (versioni final për demo):** https://the-last-seed-web.vercel.app/
 Hapet në shfletues, në laptop ose telefon, pa instalim.
-Kodi QR për prezantimin (kolegët skanojnë dhe luajnë): https://ella372.github.io/The-Last-Seed/qr.html
+Kodi QR për prezantimin (kolegët skanojnë dhe luajnë): https://the-last-seed-web.vercel.app/qr.html
+
+Loja hostohet në Vercel nga dosja `web/` e degës `main`: çdo push në `main` e përditëson lojën online vetë.
 
 Versioni final është **versioni web** në `web/index.html`: një skedar i vetëm HTML me three.js, që përmban të gjithë lojën. Ky është versioni që hostohet dhe prezantohet.
 
-Projekti Unity në këtë repo (`Assets/Scripts/TheLastSeed3D`) është versioni i parë i lojës së re 3D. Mbetet si referencë dhe nuk ka përmirësimet e fundit (muzika, vështirësia, yjet, harta). Për ta hapur: Unity 6 (6000.6.7f1) → `Assets/Scenes/SampleScene` → Play. Build-i i tij për web ndodhet te https://ella372.github.io/The-Last-Seed/unity/.
+Projekti Unity në këtë repo (`Assets/Scripts/TheLastSeed3D`) është versioni i parë i lojës së re 3D. Mbetet si referencë dhe nuk ka përmirësimet e fundit (muzika, vështirësia, yjet, harta). Për ta hapur: Unity 6 (6000.6.7f1) → `Assets/Scenes/SampleScene` → Play.
 
 ## Kontrollet
 

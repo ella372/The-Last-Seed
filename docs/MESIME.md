@@ -14,4 +14,4 @@ Gjashtë mësime nga zhvillimi i lojës, secili me një ngjarje që ndodhi reali
 
 6. **Testuesi real gjen atë që kodi s'e tregon.** Pyetja "ku duhet ta mbjell farën?" dhe teksti që del jashtë kartës u gjetën vetëm duke luajtur. Edhe ngjyrat që "dukeshin mirë" në kod u gjykuan si shumë të ndritshme kur u pa loja. *Diskutim:* kush e luan lojën çdo javë dhe si e regjistrojmë?
 
-7. **Hostimi zbulon probleme të reja.** Për ta vënë lojën online u desh kompresim me "Decompression Fallback", të drejta admin në repo për GitHub Pages dhe një degë e veçantë `gh-pages`. *Diskutim:* pse ia vlen të hostohet herët, jo vetëm para prezantimit.
+7. **Hostimi zbulon probleme të reja.** Fillimisht provuam GitHub Pages, por kërkonte të drejta admin dhe një degë të veçantë; profesori na kërkoi të mos e përdorim. E kaluam lojën në Vercel, që e merr drejt nga dosja `web/` dhe bën deploy vetë pas çdo push. *Diskutim:* pse ia vlen të hostohet herët, jo vetëm para prezantimit.
