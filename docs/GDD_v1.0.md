@@ -75,8 +75,6 @@ Porta → hyrja kinematografike → menyja (zgjedhja e robotit dhe e vështirës
 | Bomba dëmton dhe ngadalëson | Armiku i goditur humbet jetë dhe lëviz më ngadalë |
 | Pauza e ngrin lojën | Pozicioni nuk ndryshon gjatë pauzës |
 
-Rastet e plota të testimit dhe evidenca janë te PBT9 (Test Plan, Bug Backlog, Fix Evidence, Regression, Alpha Gate).
-
 ## 10. Teknologjia
 
 - **Versioni final:** HTML, CSS, JavaScript, three.js r128, Web Audio API, në `web/index.html`.

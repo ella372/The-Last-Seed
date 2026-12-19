@@ -6,7 +6,7 @@ Gjashtë mësime nga zhvillimi i lojës, secili me një ngjarje që ndodhi reali
 
 2. **Ndryshimet e paruajtura bllokojnë Pull-in.** Pull-i u ndal nga ndryshime lokale në skriptat e lojës së vjetër dhe u zgjidh me një degë backup. *Diskutim:* commit të vegjël, degë për çdo punë, PR para merge-it.
 
-3. **Një ndryshim mund të prishë diçka tjetër.** Gjatë kthimit në një version të mëparshëm, arkat pushuan së hapuri (B-04 te PBT9). *Diskutim:* pse regression testing duhet pas çdo fix-i.
+3. **Një ndryshim mund të prishë diçka tjetër.** Gjatë kthimit në një version të mëparshëm, arkat pushuan së hapuri. *Diskutim:* pse regression testing duhet pas çdo fix-i.
 
 4. **Dokumentimi vjetërohet bashkë me kodin.** README dhe issues përshkruanin ende lojën me grid dhe turne, pasi loja kishte ndryshuar. *Diskutim:* README dhe issues përditësohen në të njëjtin PR me kodin.
 
