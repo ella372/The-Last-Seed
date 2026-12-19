@@ -8,3 +8,7 @@
 .vs/
 *.csproj
 *.sln
+
+# skedarë të IDE-ve, krijohen vetë në çdo kompjuter
+.vscode/
+*.slnx

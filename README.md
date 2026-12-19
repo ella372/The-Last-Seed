@@ -32,6 +32,7 @@ Të ringjallen pemët e vdekura në 4 nivele dhe të mundet Golemi i Hirit në n
 
 **Online (versioni final për demo):** https://ella372.github.io/The-Last-Seed/
 Hapet në shfletues, në laptop ose telefon, pa instalim.
+Kodi QR për prezantimin (kolegët skanojnë dhe luajnë): https://ella372.github.io/The-Last-Seed/qr.html
 
 Versioni final është **versioni web** në `web/index.html`: një skedar i vetëm HTML me three.js, që përmban të gjithë lojën. Ky është versioni që hostohet dhe prezantohet.
 
@@ -72,10 +73,16 @@ Projekti Unity në këtë repo (`Assets/Scripts/TheLastSeed3D`) është versioni
 
 ## Dokumentimi i projektit
 
-Plani i punës dhe mësimet ndodhen te `docs/`. Dokumentet e mëposhtme dorëzohen veçmas dhe nuk ndodhen në këtë repo:
+Te `docs/` ndodhen:
+
+- `GDD_v1.0.md`: dizajni i lojës finale (mekanikat, nivelet, rregullat e testueshme);
+- `PLANI_I_PUNES.md`: si organizohet puna;
+- `MESIME.md`: mësimet për diskutim.
+
+Dokumentet e mëposhtme dorëzohen veçmas dhe nuk ndodhen në këtë repo:
 
 - Project Charter v0.1: analiza e ideve, Problem Statement, rregullat e lojës, komponenti algoritmik dhe kufizimet e projektit.
 - Project Charter v0.2: analiza e lojtarit dhe kontekstit të përdorimit, Player & Use Context Canvas, historitë e lojtarit dhe rreziqet e përvojës.
 - Game Design Document (GDD) v0.1: Core Gameplay Loop, Game States, rregullat e testueshme, kushtet e fitores, rastet e testimit dhe Playtest Report.
 
-Këto dokumente u shkruan për versionin e parë të lojës. Ku ndryshojnë nga ky README, vlen ky README, sepse përshkruan lojën aktuale.
+Këto dokumente u shkruan për versionin e parë të lojës (grid me turne). Ku ndryshojnë nga GDD v1.0 dhe ky README, vlejnë GDD v1.0 dhe README, sepse përshkruajnë lojën finale.
